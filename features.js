@@ -8,8 +8,8 @@
 const APP = {
 
   // ---------- About your app ----------
-  title: "CHANGE_ME: your app's name",
-  purpose: "CHANGE_ME: one sentence. Who is it for, and what does it help them decide?",
+  title: "Is this Recyclable?",
+  purpose: "Anyone can use this app to determine if an item is recyclable or not.",
 
   // ---------- Test mode ----------
   // true  = while you test (Project 3 Part 3). Your features are hidden, and
@@ -37,7 +37,7 @@ const APP = {
 
   // Guide the user: tell them when the picture is too dark or too blurry.
   // Detection apps also say "Move closer" when the objects look very small.
-  guide: { on: false, tooDarkBelow: 60, tooBlurryBelow: 40, moveCloserBelow: 0.02 },
+  guide: { on: true, tooDarkBelow: 60, tooBlurryBelow: 40, moveCloserBelow: 0.02 },
 
   // Best photo: keep the best picture so far (highest confidence), with a Save button.
   bestPhoto: { on: false },
@@ -48,8 +48,8 @@ const APP = {
   messages: {
     on: false,
     text: {
-      "CHANGE_ME class name": "CHANGE_ME: what the user should do",
-      "CHANGE_ME other class": "CHANGE_ME: what the user should do",
+      "Recycable": "Recycle this item.",
+      "Non-Recycable": "This item is trash.",
     },
   },
 
