@@ -46,7 +46,7 @@ const APP = {
 
   // A message for each class. Use your own class names, exactly as in classes.json.
   messages: {
-    on: false,
+    on: true,
     text: {
       "Recyclable": "Recycle this item.",
       "Non-Recyclable": "This item is trash.",
