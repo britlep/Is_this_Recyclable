@@ -48,8 +48,8 @@ const APP = {
   messages: {
     on: false,
     text: {
-      "Recycable": "Recycle this item.",
-      "Non-Recycable": "This item is trash.",
+      "Recyclable": "Recycle this item.",
+      "Non-Recyclable": "This item is trash.",
     },
   },
 
