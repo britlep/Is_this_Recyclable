@@ -9,7 +9,7 @@ const APP = {
 
   // ---------- About your app ----------
   title: "Is this Recyclable?",
-  purpose: "Anyone can use this app to determine if an item is recyclable or not.",
+  purpose: "Anyone can use this app to determine if an item is recyclable or trash.",
 
   // ---------- Test mode ----------
   // true  = while you test (Project 3 Part 3). Your features are hidden, and
